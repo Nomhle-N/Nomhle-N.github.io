@@ -611,6 +611,25 @@ My portfolio is now live online. This experience taught me an easy way to publis
 
 ---
 
+## 🏗️ Solution Architecture
+
+**Evidence:**
+
+<img src="solution.png" alt="GoClean Solution Architecture" width="500">
+
+**Reflection:**
+
+- **Situation:** GoClean is a laundry pickup and delivery service with many parts, such as user accounts, laundry orders, payments, order tracking, notifications and delivery. It also has two types of users, customers and admins, who need different things from the system. We needed a clear picture of how all these parts would connect.
+
+- **Task:** Our team needed to create a solution architecture diagram for GoClean. It had to show who uses the system, the main parts of the application, the tools planned for each part, and how information moves between them. It also had to be easy to understand.
+
+- **Action:** We divided the system into layers. We started with the users, then showed the presentation layer built with React and TypeScript, which includes the customer app and admin dashboard. We added an API gateway for authentication and rate limiting, followed by the Spring Boot services for users, laundry, orders, payments, tracking, notifications, admin and delivery. For data and messaging, we included MySQL, Redis, RabbitMQ and cloud storage. We also showed outside services such as the payment gateway, email and SMS, maps and delivery partners. Lastly, we added infrastructure tools and important concerns such as security, monitoring, logging, backups and scalability.
+
+- **Result:** We ended up with one diagram that gives an overview of the whole GoClean system. It shows how the different parts work together and which part is responsible for each function. This makes the system easier to explain and gives the team a guide to refer to when working on different features.
+
+- **What I Learned:** I learned that an application is made up of more than the screens that users see. The front end, services, database and outside tools all need to work together. I also learned that planning the architecture early helps a team understand the bigger picture, and that security, backups and monitoring should be considered from the start and not added at the end.
+
+---
 
 ## 💻 Portfolio Development & Web Publishing
 
