@@ -166,11 +166,12 @@ My portfolio is now live online. This experience taught me an easy way to publis
 
 **Evidence:**
 
-<img src="charter-page-1.jpg" alt="GoClean Agile Team Charter - Page 1" width="400">
-<img src="charter-page-2.jpg" alt="GoClean Agile Team Charter - Page 2" width="400">
-<img src="charter-page-3.jpg" alt="GoClean Agile Team Charter - Page 3" width="400">
-<img src="charter-page-4.jpg" alt="GoClean Agile Team Charter - Page 4" width="400">
-<img src="charter-page-5.jpg" alt="GoClean Agile Team Charter - Page 5" width="400">
+<img src="charter-page-1.jpg" alt="GoClean Agile Team Charter - Page 1" width="500">
+<img src="charter-page-3.jpg" alt="GoClean Agile Team Charter - Page 3" width="500">
+<img src="charter-page-2.jpg" alt="GoClean Agile Team Charter - Page 2" width="500">
+<img src="charter-page-5.jpg" alt="GoClean Agile Team Charter - Page 5" width="500">
+<img src="charter-page-4.jpg" alt="GoClean Agile Team Charter - Page 4" width="500">
+
 
 **Reflection:**
 
