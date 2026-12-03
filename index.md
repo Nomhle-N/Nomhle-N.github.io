@@ -552,23 +552,23 @@ My portfolio is now live online. This experience taught me an easy way to publis
 
 <table>
 <tr>
-<td align="center"><img src="1001049805.jpg" alt="Sprint 1 Board" width="150"><br><b>Sprint 1 Board</b></td>
-<td align="center"><img src="1001049780.jpg" alt="Sprint 2 Board" width="150"><br><b>Sprint 2 Board</b></td>
-<td align="center"><img src="1001049781.jpg" alt="Sprint 3 Board" width="150"><br><b>Sprint 3 Board</b></td>
-<td align="center"><img src="1001049782.jpg" alt="Sprint 4 Board" width="150"><br><b>Sprint 4 Board</b></td>
-<td align="center"><img src="1001049784.jpg" alt="Sprint 5 Board" width="150"><br><b>Sprint 5 Board</b></td>
+<td align="center"><img src="1001049805.jpg" alt="Sprint 1 Board" width="200"><br><b>Sprint 1 Board</b></td>
+<td align="center"><img src="1001049780.jpg" alt="Sprint 2 Board" width="200"><br><b>Sprint 2 Board</b></td>
+<td align="center"><img src="1001049781.jpg" alt="Sprint 3 Board" width="200"><br><b>Sprint 3 Board</b></td>
+<td align="center"><img src="1001049782.jpg" alt="Sprint 4 Board" width="200"><br><b>Sprint 4 Board</b></td>
+<td align="center"><img src="1001049784.jpg" alt="Sprint 5 Board" width="200"><br><b>Sprint 5 Board</b></td>
 </tr>
 <tr>
-<td align="center"><img src="1001049793.jpg" alt="Sprint 6 Board" width="150"><br><b>Sprint 6 Board</b></td>
-<td align="center"><img src="1001049794.jpg" alt="Sprint 7 Board" width="150"><br><b>Sprint 7 Board</b></td>
-<td align="center"><img src="1001049795.jpg" alt="Sprint 8 Board" width="150"><br><b>Sprint 8 Board</b></td>
-<td align="center"><img src="1001049796.jpg" alt="Sprint 9 Board" width="150"><br><b>Sprint 9 Board</b></td>
-<td align="center"><img src="1001049798.jpg" alt="Sprint 10 Board" width="150"><br><b>Sprint 10 Board</b></td>
+<td align="center"><img src="1001049793.jpg" alt="Sprint 6 Board" width="200"><br><b>Sprint 6 Board</b></td>
+<td align="center"><img src="1001049794.jpg" alt="Sprint 7 Board" width="200"><br><b>Sprint 7 Board</b></td>
+<td align="center"><img src="1001049795.jpg" alt="Sprint 8 Board" width="200"><br><b>Sprint 8 Board</b></td>
+<td align="center"><img src="1001049796.jpg" alt="Sprint 9 Board" width="200"><br><b>Sprint 9 Board</b></td>
+<td align="center"><img src="1001049798.jpg" alt="Sprint 10 Board" width="200"><br><b>Sprint 10 Board</b></td>
 </tr>
 <tr>
-<td align="center"><img src="1001049799.jpg" alt="Sprint 11 Board" width="150"><br><b>Sprint 11 Board</b></td>
-<td align="center"><img src="1001049800.jpg" alt="Sprint 12 Board" width="150"><br><b>Sprint 12 Board</b></td>
-<td align="center"><img src="1001049801.jpg" alt="Sprint 13 Board" width="150"><br><b>Sprint 13 Board</b></td>
+<td align="center"><img src="1001049799.jpg" alt="Sprint 11 Board" width="200"><br><b>Sprint 11 Board</b></td>
+<td align="center"><img src="1001049800.jpg" alt="Sprint 12 Board" width="200"><br><b>Sprint 12 Board</b></td>
+<td align="center"><img src="1001049801.jpg" alt="Sprint 13 Board" width="200"><br><b>Sprint 13 Board</b></td>
 </tr>
 </table>
 
