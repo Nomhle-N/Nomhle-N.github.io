@@ -194,13 +194,13 @@ My portfolio is now live online. This experience taught me an easy way to publis
 <b>Evidence:</b>
 
 <p><i>Trello User Stories list: User Stories 1 to 4</i></p>
-<img src="user1.jng" alt="Trello User Stories board: User Stories 1 to 4" style="max-width:100%; width:350px; border:1px solid #d0d7de; border-radius:8px;">
+<img src="user1.png" alt="Trello User Stories board: User Stories 1 to 4" style="max-width:100%; width:150px; border:1px solid #d0d7de; border-radius:8px;">
 
 <p><i>Trello User Stories list: User Stories 5 to 8</i></p>
-<img src="user2.jpg" alt="Trello User Stories board: User Stories 5 to 8" style="max-width:100%; width:350px; border:1px solid #d0d7de; border-radius:8px;">
+<img src="user2.jpg" alt="Trello User Stories board: User Stories 5 to 8" style="max-width:100%; width:150px; border:1px solid #d0d7de; border-radius:8px;">
 
 <p><i>Trello User Stories list: User Stories 9 to 12</i></p>
-<img src="user3.jpg" alt="Trello User Stories board: User Stories 9 to 12" style="max-width:100%; width:350px; border:1px solid #d0d7de; border-radius:8px;">
+<img src="user3.jpg" alt="Trello User Stories board: User Stories 9 to 12" style="max-width:100%; width:150px; border:1px solid #d0d7de; border-radius:8px;">
 
 <br>
 
