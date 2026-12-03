@@ -190,6 +190,306 @@ My portfolio is now live online. This experience taught me an easy way to publis
 
 ## 📝 User Stories and Tasks
 
+<br>
+
+<details>
+
+<summary><b>Click here to view User Stories & Task Breakdown</b></summary>
+
+<br>
+
+<h3>Project User Stories & Task Breakdown</h3>
+
+<h4>1. Account Login & Session Access</h4>
+
+<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
+
+  <b>As a</b> registered customer,<br>
+
+  <b>I want to</b> log into my account using my email and password,<br>
+
+  <b>So that</b> I can securely access my personal dashboard, view my profile, and manage my laundry orders.
+
+</blockquote>
+
+<ul>
+
+  <li><b>Task 1 (Design):</b> Build a responsive Login HTML interface with inputs for email and password.</li>
+
+  <li><b>Task 2 (Development):</b> Connect the login form submit event to the backend authentication API and verify credentials using bcrypt.</li>
+
+  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test client-side JavaScript validation and verify session state persistence across browser refreshes.</li>
+
+  <li><b>Task 4 (Documentation):</b> Document authentication flow and session handling rules.</li>
+
+</ul>
+
+<h4>2. Password Recovery & Reset Flow</h4>
+
+<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
+
+  <b>As a</b> customer who forgot my password,<br>
+
+  <b>I want to</b> request a password reset email,<br>
+
+  <b>So that</b> I can safely regain access to my account.
+
+</blockquote>
+
+<ul>
+
+  <li><b>Task 1 (Design):</b> Build "Forgot Password" and "Reset Password" web forms.</li>
+
+  <li><b>Task 2 (Development):</b> Create API logic to generate expiring reset tokens in Supabase and send reset links via Resend API.</li>
+
+  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test password reset link expiration, token validation, and password hash updates.</li>
+
+  <li><b>Task 4 (Documentation):</b> Document password reset flow and security edge cases.</li>
+
+</ul>
+
+<h4>3. Placing a Laundry Pickup Order</h4>
+
+<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
+
+  <b>As a</b> customer,<br>
+
+  <b>I want to</b> select my laundry service, pickup/delivery dates, and address details,<br>
+
+  <b>So that</b> the GoClean team can pick up my clothes and fulfill my order.
+
+</blockquote>
+
+<ul>
+
+  <li><b>Task 1 (Design):</b> Design the order placement screen with service selection, address inputs, and date pickers.</li>
+
+  <li><b>Task 2 (Development):</b> Write frontend script to post order payload to Supabase and bind order records to the user_id.</li>
+
+  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test order form validation, date selection limits, and summary redirection after successful booking.</li>
+
+  <li><b>Task 4 (Documentation):</b> Document order processing fields and database mapping.</li>
+
+</ul>
+
+<h4>4. Order Tracking Page</h4>
+
+<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
+
+  <b>As a</b> customer with an active laundry order,<br>
+
+  <b>I want to</b> track the real-time status and pickup/delivery progress of my laundry,<br>
+
+  <b>So that</b> I know exactly when to expect my clean clothes.
+
+</blockquote>
+
+<ul>
+
+  <li><b>Task 1 (Design):</b> Design the "Track Order" interface page with a visual status timeline.</li>
+
+  <li><b>Task 2 (Development):</b> Implement backend database queries to fetch active status stages for logged-in users.</li>
+
+  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test real-time status updates and timestamp displays across active order stages.</li>
+
+  <li><b>Task 4 (Documentation):</b> Document status state transitions and tracking logic.</li>
+
+</ul>
+
+<h4>5. Order History Page</h4>
+
+<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
+
+  <b>As a</b> returning customer,<br>
+
+  <b>I want to</b> view a history of all my past laundry orders and invoices,<br>
+
+  <b>So that</b> I can review previous spending and rebook preferred services easily.
+
+</blockquote>
+
+<ul>
+
+  <li><b>Task 1 (Design):</b> Design a clear list view of past completed orders and receipts.</li>
+
+  <li><b>Task 2 (Development):</b> Configure historical order data retrieval from Supabase filtered by account ID.</li>
+
+  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test order history under higher record volumes so no past orders are omitted.</li>
+
+  <li><b>Task 4 (Documentation):</b> Document historical query logic and data archival rules.</li>
+
+</ul>
+
+<h4>6. Editable Profile Management</h4>
+
+<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
+
+  <b>As a</b> registered customer,<br>
+
+  <b>I want to</b> view and update my personal account details and preferences,<br>
+
+  <b>So that</b> I can keep my contact information and delivery address accurate.
+
+</blockquote>
+
+<ul>
+
+  <li><b>Task 1 (Design):</b> Build a responsive Profile Management web page pre-populated with current user data.</li>
+
+  <li><b>Task 2 (Development):</b> Execute UPDATE queries against user profile tables upon form submission.</li>
+
+  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test profile input validation for phone numbers, addresses, and success alert popups.</li>
+
+  <li><b>Task 4 (Documentation):</b> Document profile schema fields and update constraints.</li>
+
+</ul>
+
+<h4>7. User Sign Out & Session Termination</h4>
+
+<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
+
+  <b>As a</b> logged-in customer,<br>
+
+  <b>I want to</b> log out of my account,<br>
+
+  <b>So that</b> my session is terminated safely on a shared device.
+
+</blockquote>
+
+<ul>
+
+  <li><b>Task 1 (Design):</b> Add an accessible "Log Out" button in the application navigation header.</li>
+
+  <li><b>Task 2 (Development):</b> Write JavaScript logic to clear session state and user data from browser storage.</li>
+
+  <li><b>Task 3 (Nomhle - QA & Testing):</b> Verify complete session token destruction and redirection to the landing page upon logging out.</li>
+
+  <li><b>Task 4 (Documentation):</b> Document session termination and security cleanup rules.</li>
+
+</ul>
+
+<h4>8. Pricing & Packages Page</h4>
+
+<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
+
+  <b>As a</b> customer browsing the GoClean services,<br>
+
+  <b>I want to</b> view transparent pricing and laundry package details,<br>
+
+  <b>So that</b> I can easily compare service costs and choose the best option for my budget.
+
+</blockquote>
+
+<ul>
+
+  <li><b>Task 1 (Design):</b> Design a clear, visual pricing card display.</li>
+
+  <li><b>Task 2 (Development):</b> Store pricing data centralized in the database for dynamic updates.</li>
+
+  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test pricing displays on all mobile and desktop devices so customers never see wrong figures.</li>
+
+  <li><b>Task 4 (Documentation):</b> Document pricing structures and package updating procedures.</li>
+
+</ul>
+
+<h4>9. Admin Dashboard</h4>
+
+<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
+
+  <b>As a</b> system administrator,<br>
+
+  <b>I want to</b> view a central management dashboard displaying overall system activity, user statistics, and order volumes,<br>
+
+  <b>So that</b> I can effectively monitor platform operations and manage service delivery.
+
+</blockquote>
+
+<ul>
+
+  <li><b>Task 1 (Design):</b> Design an admin dashboard layout for system metrics and driver assignments.</li>
+
+  <li><b>Task 2 (Development):</b> Connect dynamic database queries for real-time order status and user volume metrics.</li>
+
+  <li><b>Task 3 (Nomhle - QA & Testing):</b> Perform dashboard performance testing under simulated multi-user data loads.</li>
+
+  <li><b>Task 4 (Documentation):</b> Document admin control features and permission levels.</li>
+
+</ul>
+
+<h4>10. WhatsApp & Customer Support Integration</h4>
+
+<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
+
+  <b>As a</b> customer needing help with my laundry order,<br>
+
+  <b>I want to</b> click a quick WhatsApp support button to reach out directly to the team,<br>
+
+  <b>So that</b> I can get fast, real-time assistance with any questions or issues.
+
+</blockquote>
+
+<ul>
+
+  <li><b>Task 1 (Design):</b> Design a visible, floating WhatsApp contact button on the UI.</li>
+
+  <li><b>Task 2 (Development):</b> Configure WhatsApp message routing and integration.</li>
+
+  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test the WhatsApp link across mobile and desktop browsers to verify correct redirection.</li>
+
+  <li><b>Task 4 (Documentation):</b> Document the support routing process for team members.</li>
+
+</ul>
+
+<h4>11. MVP Pilot Test</h4>
+
+<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
+
+  <b>As a</b> project team member running a pilot launch,<br>
+
+  <b>I want to</b> execute a controlled MVP pilot test with real users and pre-order forms,<br>
+
+  <b>So that</b> I can gather valuable feedback, measure system performance, and validate core features before full release.
+
+</blockquote>
+
+<ul>
+
+  <li><b>Task 1 (Design):</b> Design a simple pre-order form.</li>
+
+  <li><b>Task 2 (Development):</b> Set up organized storage for pilot responses and system telemetry.</li>
+
+  <li><b>Task 3 (Nomhle - QA & Testing):</b> Check pilot data quality and entry consistency so test results are trustworthy.</li>
+
+  <li><b>Task 4 (Documentation):</b> Document pilot results and scaling requirements.</li>
+
+</ul>
+
+<h4>12. Website Deployment & Production Launch</h4>
+
+<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
+
+  <b>As a</b> project developer and team member,<br>
+
+  <b>I want to</b> deploy the fully tested GoClean application to the live production environment,<br>
+
+  <b>So that</b> real customers can access, use, and benefit from the laundry service platform.
+
+</blockquote>
+
+<ul>
+
+  <li><b>Task 1 (Design):</b> Polish live site UI elements so the application looks and feels complete.</li>
+
+  <li><b>Task 2 (Development):</b> Configure Vercel deployment pipeline and securely connect the live Supabase production database.</li>
+
+  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test the live production site prior to launch to ensure zero critical bugs affect real users.</li>
+
+  <li><b>Task 4 (Documentation):</b> Document and manage the deployment process for future maintenance.</li>
+
+</ul>
+
+</details>
+
 <b>Reflection:</b>
 
 <ul>
