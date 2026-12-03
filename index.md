@@ -511,25 +511,24 @@ My portfolio is now live online. This experience taught me an easy way to publis
 
 
 ## 📋 Product Backlog
-
 **Evidence:**
 
-<img src="1000987856.jpg" alt="Product Backlog" width="150">
+<video width="320" controls>
+  <source src="Product.MP4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
 
 **Reflection:**
 
-- **Situation:** By late July, our team had created many tasks for the GoClean project. These tasks included setting up the database, creating front-end pages, developing the main features, and testing the application. However, we needed to organise these tasks because completing everything at once would have been difficult. Without a clear order, we could spend too much time on smaller tasks while important features were still unfinished.
+- **Situation:** As our team developed the **GoClean** project, we built up a large product backlog containing 24 tasks across different areas—including core application features (such as cart/basket selection, delivery scheduling, search and filter, and feedback and ratings), user-facing pages (like FAQ, contact us, about us, privacy policy, legal/terms of service, and error/404 pages), technical setup and documentation (such as server and hosting setup and API documentation), and project planning and research tasks (like customer surveys, competitor analysis, risk assessment, and budget tracking). Organising these items was essential so we would not spend too much time on smaller or later-stage tasks while core features and foundational work were still unorganised.
 
-- **Task:** Our responsibility was to organise and prioritise the Trello product backlog before 30 July. We needed to decide which features were most important and which tasks had to be completed first. This would help everyone understand what needed attention and allow the team to work towards the project goals.
+- **Task:** Our responsibility was to organise and prioritise the **GoClean product backlog** before 30 July. We needed to decide which items were most critical and in what sequence tasks had to be completed so the whole team understood what required immediate attention and could work toward our project goals.
 
-- **Action:** As a team, we reviewed the tasks on our Trello board and discussed their importance. We arranged the tasks so that the basic setup and main application features would be completed before less important improvements. We also considered which tasks depended on other tasks so that we could avoid starting work before the necessary parts were ready. This helped us create a clearer plan for the upcoming sprints.
+- **Action:** As a team, we reviewed the tasks in our product backlog and discussed their importance and urgency. We grouped and ordered the items so foundational setup and core application features would be addressed before lower-priority pages or supporting tasks. We also reviewed task dependencies and team member assignments so work could move cleanly into our sprint backlog without starting steps before prerequisite work was ready.
 
-- **Result:** Having an organised product backlog made it easier for our team to understand what needed to be done. It helped us focus on the most important features first and reduced confusion when deciding what to work on next. It also gave us a clear list of tasks that could be moved into the sprint backlogs.
+- **Result:** Having an organised product backlog made it much clearer for our team to see what needed to be done first and reduced confusion when deciding what to work on next. It also gave us a well-structured list of prioritised tasks ready to move into our sprint backlog.
 
-- **What I Learned:** I learned that planning and prioritising tasks are important parts of software development. Not every task has the same level of importance, so a team must understand which features are needed first. I also learned that a product backlog is not just a list of work but a guide that helps the team stay organised, manage time, and make better decisions throughout the project.
-
-
----
+- **What I Learned:** I learned that planning, prioritising, and sequencing tasks are essential parts of software development. Because tasks vary in importance, urgency, and dependencies, a well-maintained product backlog is not just a list of work ,it is a practical guide that keeps the team aligned, helps manage time effectively, and supports better decisions throughout the project.
 
 
 ## 🏃 Sprint Backlog & Boards
