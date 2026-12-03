@@ -550,25 +550,15 @@ My portfolio is now live online. This experience taught me an easy way to publis
 
 ## 🏃 Sprint Backlog & Boards
 
-### Sprint 1 Board
-
-<img src="1000987851.jpg" alt="Sprint 1 Board" width="250">
-
-### Sprint 2 Board
-
-<img src="1000987852.jpg" alt="Sprint 2 Board" width="250">
-
-### Sprint 3 Board
-
-<img src="1000987853.jpg" alt="Sprint 3 Board" width="250">
-
-### Sprint 4 Board
-
-<img src="1000987854.jpg" alt="Sprint 4 Board" width="250">
-
-### Sprint 5 Board
-
-<img src="1000987855.jpg" alt="Sprint 5 Board" width="250">
+<table>
+<tr>
+<td align="center"><img src="1000987851.jpg" alt="Sprint 1 Board" width="150"><br><b>Sprint 1 Board</b></td>
+<td align="center"><img src="1000987852.jpg" alt="Sprint 2 Board" width="150"><br><b>Sprint 2 Board</b></td>
+<td align="center"><img src="1000987853.jpg" alt="Sprint 3 Board" width="150"><br><b>Sprint 3 Board</b></td>
+<td align="center"><img src="1000987854.jpg" alt="Sprint 4 Board" width="150"><br><b>Sprint 4 Board</b></td>
+<td align="center"><img src="1000987855.jpg" alt="Sprint 5 Board" width="150"><br><b>Sprint 5 Board</b></td>
+</tr>
+</table>
 
 **Reflection:**
 
