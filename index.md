@@ -140,266 +140,185 @@ My portfolio is now live online. This experience taught me an easy way to publis
 
 # 🧼 GoClean Agile Project Management & WIL Reflections
 ---
-
 ## 🌐 Live Web Application & Deployment Reflection
-**Evidence:** [GoClean Live Web Application](https://go-clean-one.vercel.app/)
+
+**Evidence:**
+
+<img src="goclean-live-site.png" alt="GoClean Live Web Application" width="500">
 
 **Reflection:**
-- **Situation:** Our GoClean project started as a local Express and MySQL application running only on individual laptops, which limited our ability to showcase a working prototype to stakeholders.
-- **Task:** Our team needed to transition the application to a cloud architecture so it could be hosted live and accessed anywhere via a public URL, while ensuring user login functionality worked reliably.
-- **Action:** We collaborated to migrate our database to Supabase (PostgreSQL) with Row Level Security, integrated Vercel serverless API functions, set up Resend for real password recovery emails, and deployed the front end on Vercel. I specifically worked on developing the user authentication interface, building the login form flow, and verifying that user credentials log in properly to access application features.
-- **Result:** Successfully deploying the application live on Vercel gave us hands-on experience with production-ready cloud deployment, user login validation, serverless backend integration, and full-stack project workflows.
+
+- **Situation:** Our GoClean project started as a local Express and MySQL application that could only run on our own laptops. This made it difficult to share the application with other people, test it from different locations, and show the progress we had made. We realised that keeping the application locally would limit how people could access and use it.
+
+- **Task:** Our team needed to move the application online so that anyone with the link could access it. We also had to make sure that important features, especially user login and password recovery, worked correctly in the live environment.
+
+- **Action:** We worked together to move our database from MySQL to Supabase using PostgreSQL and Row Level Security. We also set up Vercel serverless functions, connected Resend to send real password reset emails, and published the front end using Vercel. My responsibility was working on the login page and sign-in process. I checked that users could enter their details, sign in successfully, and access the application. I also helped test the login process to identify any problems before the application went live.
+
+- **Result:** We successfully made GoClean available online through Vercel. This allowed people to access the application without needing to run it on our laptops. It also gave our team practical experience with cloud hosting, databases, backend functions, security, and connecting different technologies. I was proud to see the application move from a local project to something people could access through a real web link.
+
+- **What I Learned:** I learned that deploying an application involves more than just uploading a website. The database, backend, security settings, and login system must all work together. I also learned that testing is very important because problems that do not appear on a local computer may happen when the application is online. This experience improved my understanding of how real-world web applications are hosted and maintained.
+
 
 ---
 
 
 ## 🤝 Agile Team Charter
-**Evidence:** [GoClean Agile Team Charter](Agile_Team_Charter_GoClean.pdf)
+
+**Evidence:**
+
+<img src="charter-page-1.jpg" alt="GoClean Agile Team Charter - Page 1" width="400">
+<img src="charter-page-2.jpg" alt="GoClean Agile Team Charter - Page 2" width="400">
+<img src="charter-page-3.jpg" alt="GoClean Agile Team Charter - Page 3" width="400">
+<img src="charter-page-4.jpg" alt="GoClean Agile Team Charter - Page 4" width="400">
+<img src="charter-page-5.jpg" alt="GoClean Agile Team Charter - Page 5" width="400">
 
 **Reflection:**
-- **Situation:** Our group of five started working on the GoClean project after our lecturer suggested changing our idea from a clinic booking system to a laundry pickup and delivery service. We needed ground rules on how to work together.
-- **Task:** As a developer, I needed to understand my role building the system using Java Spring Boot and help my team agree on our goals and team rules.
-- **Action:** Together, we wrote a team charter. We listed our core values, such as respect, clear communication, and teamwork, and decided how we would handle our tasks.
-- **Result:** The charter gave every team member a clear job and kept us working well together. I learned that setting team rules early saves a lot of time and confusion later.
+
+- **Situation:** Our group of five started working on GoClean after our lecturer suggested changing our original idea from a clinic booking system to a laundry pickup and delivery service. This meant that we had to adjust our plans and think about a completely different type of application. Since we were working as a team, we needed to understand how we would communicate, share responsibilities, and work towards the same goal.
+
+- **Task:** As a developer, my responsibility was to understand my role in building the system using Java Spring Boot and contribute to the team's progress. I also needed to take part in creating clear team rules so that everyone understood their responsibilities and what was expected from them.
+
+- **Action:** We worked together to create an Agile Team Charter. We discussed and wrote down our team values, including respect, honesty, communication, commitment, and teamwork. We also agreed on how tasks would be shared, how decisions would be made, and how we would handle disagreements or challenges. Everyone had an opportunity to contribute their ideas so that the charter represented the whole group.
+
+- **Result:** Creating the team charter helped us understand each other's responsibilities and gave us a clear way of working together. It also helped us adjust to the change in our project idea without losing focus on our main goal. When everyone understood their role, it became easier to organise the work and support one another.
+
+- **What I Learned:** I learned that teamwork requires more than just dividing tasks between people. It also requires good communication, respect, responsibility, and trust. Having a team charter from the beginning can prevent misunderstandings and make it easier to solve problems. I also learned that being flexible is important because project ideas and plans can change during development.
+
 
 ---
-## 📝 User Stories and Tasks
-<b>Evidence:</b> <a href="https://trello.com/b/Ia2c4Am0/goclean-app">GoClean Trello board</a>
 
-<br>
+
+## 📝 User Stories and Tasks
 
 <b>Reflection:</b>
+
 <ul>
-  <li><b>Situation:</b> On 24 July, we presented our Trello backlog to our lecturer, who pointed out that our cards looked like internal developer chores (e.g., "Build DB connection") rather than value-driven user stories following the proper "As a user, I want to X so that Y" format.</li>
-  <li><b>Task:</b> My responsibility was to lead the effort in refactoring our backlog tasks into standard Agile User Stories, while also owning the Quality Assurance and Verification tasks across all project sprints.</li>
-  <li><b>Action:</b> I wrote out and standardized the user stories for our core features—including authentication, order placement, real-time tracking, profile management, customer support, and deployment. Additionally, I took personal ownership of the testing and validation subtasks across each sprint: verifying login session persistence, checking responsive pricing layouts on multiple screen sizes, auditing pilot test data quality, and performing final user acceptance testing on our live Vercel deployment before launch.</li>
-  <li><b>Result:</b> Restructuring our backlog into user stories gave the team clear context on customer value, while establishing 1-to-1 traceability between our Trello sprint board and project documentation. This approach ensured that every feature was thoroughly tested and verified before reaching production.</li>
+
+  <li><b>Situation:</b> On 24 July, we presented our Trello backlog to our lecturer. She pointed out that some of our cards were written as developer tasks, such as "Build DB connection", instead of proper user stories. She explained that user stories should follow the format "As a user, I want to do something so that I can achieve a goal." This helped us understand that our tasks needed to explain what the user wanted to achieve rather than only describing the technical work.</li>
+
+  <li><b>Task:</b> My responsibility was to lead the process of changing our existing tasks into proper user stories. I also had to take responsibility for testing and checking the quality of the application throughout the different sprints. I needed to make sure that the features we developed were useful, easy to understand, and working correctly.</li>
+
+  <li><b>Action:</b> I went through the main features of GoClean and wrote user stories for functions such as logging in, booking laundry orders, tracking orders, managing profiles, contacting customer support, and launching the website. I made sure that each story explained what the user wanted and why the feature was important. I also handled testing during the sprints. This included checking whether login sessions stayed active, testing pricing layouts on different screen sizes, checking pilot test data, and testing the live Vercel website before launch. When I found problems, I checked them and helped make sure they were addressed.</li>
+
+  <li><b>Result:</b> Rewriting the tasks as user stories made our Trello backlog clearer and easier for the team to understand. It helped us focus on what customers would need from the application instead of only thinking about the technical work. Taking responsibility for testing also helped us identify problems earlier and improve the quality of the application before launch. It made it easier to connect our development work with the needs of the people who would use GoClean.</li>
+
+  <li><b>What I Learned:</b> I learned that user stories are important because they help developers understand the application from the user's point of view. I also learned that testing should happen throughout development and not only at the end of a project. Finding problems early saves time and makes it easier to improve the system. This experience also helped me improve my planning, problem-solving, and attention to detail.</li>
+
 </ul>
 
-<br>
 
-<details>
-<summary><b>Click here to view User Stories & Task Breakdown</b></summary>
-<br>
+---
 
-<h3>Project User Stories & Task Breakdown</h3>
-
-<h4>1. Account Login & Session Access</h4>
-<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
-  <b>As a</b> registered customer,<br>
-  <b>I want to</b> log into my account using my email and password,<br>
-  <b>So that</b> I can securely access my personal dashboard, view my profile, and manage my laundry orders.
-</blockquote>
-<ul>
-  <li><b>Task 1 (Design):</b> Build a responsive Login HTML interface with inputs for email and password.</li>
-  <li><b>Task 2 (Development):</b> Connect the login form submit event to the backend authentication API and verify credentials using bcrypt.</li>
-  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test client-side JavaScript validation and verify session state persistence across browser refreshes.</li>
-  <li><b>Task 4 (Documentation):</b> Document authentication flow and session handling rules.</li>
-</ul>
-
-<h4>2. Password Recovery & Reset Flow</h4>
-<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
-  <b>As a</b> customer who forgot my password,<br>
-  <b>I want to</b> request a password reset email,<br>
-  <b>So that</b> I can safely regain access to my account.
-</blockquote>
-<ul>
-  <li><b>Task 1 (Design):</b> Build "Forgot Password" and "Reset Password" web forms.</li>
-  <li><b>Task 2 (Development):</b> Create API logic to generate expiring reset tokens in Supabase and send reset links via Resend API.</li>
-  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test password reset link expiration, token validation, and password hash updates.</li>
-  <li><b>Task 4 (Documentation):</b> Document password reset flow and security edge cases.</li>
-</ul>
-
-<h4>3. Placing a Laundry Pickup Order</h4>
-<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
-  <b>As a</b> customer,<br>
-  <b>I want to</b> select my laundry service, pickup/delivery dates, and address details,<br>
-  <b>So that</b> the GoClean team can pick up my clothes and fulfill my order.
-</blockquote>
-<ul>
-  <li><b>Task 1 (Design):</b> Design the order placement screen with service selection, address inputs, and date pickers.</li>
-  <li><b>Task 2 (Development):</b> Write frontend script to post order payload to Supabase and bind order records to the user_id.</li>
-  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test order form validation, date selection limits, and summary redirection after successful booking.</li>
-  <li><b>Task 4 (Documentation):</b> Document order processing fields and database mapping.</li>
-</ul>
-
-<h4>4. Order Tracking Page</h4>
-<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
-  <b>As a</b> customer with an active laundry order,<br>
-  <b>I want to</b> track the real-time status and pickup/delivery progress of my laundry,<br>
-  <b>So that</b> I know exactly when to expect my clean clothes.
-</blockquote>
-<ul>
-  <li><b>Task 1 (Design):</b> Design the "Track Order" interface page with a visual status timeline.</li>
-  <li><b>Task 2 (Development):</b> Implement backend database queries to fetch active status stages for logged-in users.</li>
-  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test real-time status updates and timestamp displays across active order stages.</li>
-  <li><b>Task 4 (Documentation):</b> Document status state transitions and tracking logic.</li>
-</ul>
-
-<h4>5. Order History Page</h4>
-<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
-  <b>As a</b> returning customer,<br>
-  <b>I want to</b> view a history of all my past laundry orders and invoices,<br>
-  <b>So that</b> I can review previous spending and rebook preferred services easily.
-</blockquote>
-<ul>
-  <li><b>Task 1 (Design):</b> Design a clear list view of past completed orders and receipts.</li>
-  <li><b>Task 2 (Development):</b> Configure historical order data retrieval from Supabase filtered by account ID.</li>
-  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test order history under higher record volumes so no past orders are omitted.</li>
-  <li><b>Task 4 (Documentation):</b> Document historical query logic and data archival rules.</li>
-</ul>
-
-<h4>6. Editable Profile Management</h4>
-<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
-  <b>As a</b> registered customer,<br>
-  <b>I want to</b> view and update my personal account details and preferences,<br>
-  <b>So that</b> I can keep my contact information and delivery address accurate.
-</blockquote>
-<ul>
-  <li><b>Task 1 (Design):</b> Build a responsive Profile Management web page pre-populated with current user data.</li>
-  <li><b>Task 2 (Development):</b> Execute UPDATE queries against user profile tables upon form submission.</li>
-  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test profile input validation for phone numbers, addresses, and success alert popups.</li>
-  <li><b>Task 4 (Documentation):</b> Document profile schema fields and update constraints.</li>
-</ul>
-
-<h4>7. User Sign Out & Session Termination</h4>
-<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
-  <b>As a</b> logged-in customer,<br>
-  <b>I want to</b> log out of my account,<br>
-  <b>So that</b> my session is terminated safely on a shared device.
-</blockquote>
-<ul>
-  <li><b>Task 1 (Design):</b> Add an accessible "Log Out" button in the application navigation header.</li>
-  <li><b>Task 2 (Development):</b> Write JavaScript logic to clear session state and user data from browser storage.</li>
-  <li><b>Task 3 (Nomhle - QA & Testing):</b> Verify complete session token destruction and redirection to the landing page upon logging out.</li>
-  <li><b>Task 4 (Documentation):</b> Document session termination and security cleanup rules.</li>
-</ul>
-
-<h4>8. Pricing & Packages Page</h4>
-<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
-  <b>As a</b> customer browsing the GoClean services,<br>
-  <b>I want to</b> view transparent pricing and laundry package details,<br>
-  <b>So that</b> I can easily compare service costs and choose the best option for my budget.
-</blockquote>
-<ul>
-  <li><b>Task 1 (Design):</b> Design a clear, visual pricing card display.</li>
-  <li><b>Task 2 (Development):</b> Store pricing data centralized in the database for dynamic updates.</li>
-  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test pricing displays on all mobile and desktop devices so customers never see wrong figures[span_0](start_span)[span_0](end_span).</li>
-  <li><b>Task 4 (Documentation):</b> Document pricing structures and package updating procedures[span_1](start_span)[span_1](end_span).</li>
-</ul>
-
-<h4>9. Admin Dashboard</h4>
-<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
-  <b>As a</b> system administrator,<br>
-  <b>I want to</b> view a central management dashboard displaying overall system activity, user statistics, and order volumes,<br>
-  <b>So that</b> I can effectively monitor platform operations and manage service delivery.
-</blockquote>
-<ul>
-  <li><b>Task 1 (Design):</b> Design an admin dashboard layout for system metrics and driver assignments.</li>
-  <li><b>Task 2 (Development):</b> Connect dynamic database queries for real-time order status and user volume metrics.</li>
-  <li><b>Task 3 (Nomhle - QA & Testing):</b> Perform dashboard performance testing under simulated multi-user data loads.</li>
-  <li><b>Task 4 (Documentation):</b> Document admin control features and permission levels.</li>
-</ul>
-
-<h4>10. WhatsApp & Customer Support Integration</h4>
-<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
-  <b>As a</b> customer needing help with my laundry order,<br>
-  <b>I want to</b> click a quick WhatsApp support button to reach out directly to the team,<br>
-  <b>So that</b> I can get fast, real-time assistance with any questions or issues.
-</blockquote>
-<ul>
-  <li><b>Task 1 (Design):</b> Design a visible, floating WhatsApp contact button on the UI.</li>
-  <li><b>Task 2 (Development):</b> Configure WhatsApp message routing and integration.</li>
-  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test the WhatsApp link across mobile and desktop browsers to verify correct redirection.</li>
-  <li><b>Task 4 (Documentation):</b> Document the support routing process for team members.</li>
-</ul>
-
-<h4>11. MVP Pilot Test</h4>
-<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
-  <b>As a</b> project team member running a pilot launch,<br>
-  <b>I want to</b> execute a controlled MVP pilot test with real users and pre-order forms,<br>
-  <b>So that</b> I can gather valuable feedback, measure system performance, and validate core features before full release.
-</blockquote>
-<ul>
-  <li><b>Task 1 (Design):</b> Design a simple pre-order form.</li>
-  <li><b>Task 2 (Development):</b> Set up organized storage for pilot responses and system telemetry.</li>
-  <li><b>Task 3 (Nomhle - QA & Testing):</b> Check pilot data quality and entry consistency so test results are trustworthy.</li>
-  <li><b>Task 4 (Documentation):</b> Document pilot results and scaling requirements.</li>
-</ul>
-
-<h4>12. Website Deployment & Production Launch</h4>
-<blockquote style="margin-left: 20px; border-left: 4px solid #ccc; padding-left: 10px;">
-  <b>As a</b> project developer and team member,<br>
-  <b>I want to</b> deploy the fully tested GoClean application to the live production environment,<br>
-  <b>So that</b> real customers can access, use, and benefit from the laundry service platform.
-</blockquote>
-<ul>
-  <li><b>Task 1 (Design):</b> Polish live site UI elements so the application looks and feels complete.</li>
-  <li><b>Task 2 (Development):</b> Configure Vercel deployment pipeline and securely connect the live Supabase production database.</li>
-  <li><b>Task 3 (Nomhle - QA & Testing):</b> Test the live production site prior to launch to ensure zero critical bugs affect real users.</li>
-  <li><b>Task 4 (Documentation):</b> Document and manage the deployment process for future maintenance.</li>
-</ul>
-
-</details>
 
 ## 📋 Product Backlog
-**Evidence:** [GoClean Trello board](https://trello.com/b/Ia2c4Am0/goclean-app)
+
+**Evidence:**
 
 <img src="1000987856.jpg" alt="Product Backlog" width="150">
 
 **Reflection:**
-- **Situation:** By late July, our team had a long list of tasks for GoClean including the database, front-end pages, and testing that needed to be organized.
-- **Task:** We needed to sort and prioritize our Trello product backlog so we knew what to build first.
-- **Action:** As a team, we reviewed our Trello tasks and grouped them into order of importance before submitting our product backlog on 30 July.
-- **Result:** Having a clear product backlog kept our work organized and helped us avoid wasting time on the wrong features.
+
+- **Situation:** By late July, our team had created many tasks for the GoClean project. These tasks included setting up the database, creating front-end pages, developing the main features, and testing the application. However, we needed to organise these tasks because completing everything at once would have been difficult. Without a clear order, we could spend too much time on smaller tasks while important features were still unfinished.
+
+- **Task:** Our responsibility was to organise and prioritise the Trello product backlog before 30 July. We needed to decide which features were most important and which tasks had to be completed first. This would help everyone understand what needed attention and allow the team to work towards the project goals.
+
+- **Action:** As a team, we reviewed the tasks on our Trello board and discussed their importance. We arranged the tasks so that the basic setup and main application features would be completed before less important improvements. We also considered which tasks depended on other tasks so that we could avoid starting work before the necessary parts were ready. This helped us create a clearer plan for the upcoming sprints.
+
+- **Result:** Having an organised product backlog made it easier for our team to understand what needed to be done. It helped us focus on the most important features first and reduced confusion when deciding what to work on next. It also gave us a clear list of tasks that could be moved into the sprint backlogs.
+
+- **What I Learned:** I learned that planning and prioritising tasks are important parts of software development. Not every task has the same level of importance, so a team must understand which features are needed first. I also learned that a product backlog is not just a list of work but a guide that helps the team stay organised, manage time, and make better decisions throughout the project.
+
 
 ---
 
+
 ## 🏃 Sprint Backlog & Boards
-**Evidence:** [GoClean Trello board](https://trello.com/b/Ia2c4Am0/goclean-app)
 
 ### Sprint 1 Board
+
 <img src="1000987851.jpg" alt="Sprint 1 Board" width="150">
 
 ### Sprint 2 Board
+
 <img src="1000987852.jpg" alt="Sprint 2 Board" width="150">
 
 ### Sprint 3 Board
+
 <img src="1000987853.jpg" alt="Sprint 3 Board" width="150">
 
 ### Sprint 4 Board
+
 <img src="1000987854.jpg" alt="Sprint 4 Board" width="150">
 
 ### Sprint 5 Board
+
 <img src="1000987855.jpg" alt="Sprint 5 Board" width="150">
 
 **Reflection:**
-- **Situation:** After finishing our product backlog, we needed to plan which specific tasks to work on for each sprint.
-- **Task:** I helped set up our Trello sprint boards and assigned tasks to different team members.
-- **Action:** From 5 to 7 August, I worked with my team to move user stories into our active sprints and assign cards to everyone based on their availability.
-- **Result:** By 7 August, our sprint boards were ready, and I could start coding the front-end pages. I learned that sprint boards work best when every task has one clear person in charge.
+
+- **Situation:** After completing our product backlog, we needed to divide the work into smaller sections called sprints. We had different features to develop, and each team member had different responsibilities. Without proper sprint planning, it could become difficult to know which tasks were being worked on, who was responsible for them, and what still needed to be completed.
+
+- **Task:** From 5 to 7 August, I helped prepare our Trello sprint boards and organise the tasks for each team member. We needed to move the correct user stories from the product backlog into the active sprints and make sure that everyone understood their assigned work. I was also responsible for working on front-end pages and helping with testing.
+
+- **Action:** I worked with my team to organise the user stories into the different sprint boards. We assigned tasks based on each person's responsibilities and availability. We used Trello to keep track of tasks that were still waiting to be started, tasks that were currently being worked on, and tasks that had been completed. I also focused on my front-end development responsibilities and testing to make sure the features were working as expected.
+
+- **Result:** By 7 August, our sprint boards were organised and ready for the team to use. Everyone had a better understanding of their responsibilities and what needed to be completed during each sprint. This made it easier to follow our progress and identify tasks that still needed attention. I was also able to start working on the front-end pages with a clearer plan.
+
+- **What I Learned:** I learned that sprint planning helps break a large project into smaller and more manageable tasks. I also realised that assigning clear responsibilities helps prevent confusion and makes it easier to track progress. Using Trello showed me how Agile tools can help a team communicate, organise work, and complete tasks within deadlines. I also learned that team members must regularly update their boards so everyone knows the current progress.
+
 
 ---
+
 
 ## 📓 Agile Logbook
+
 **Evidence:**
-- [14-17 July](Nomhle%20Njengele%20Agile%20Logbook-1.pdf)
-- [21-24 July](Nomhle_Njengele_Agile_book_21July_to_24%20July-2.pdf)
-- [28-31 July](Nomhle_Njengele_Agile_Logbook_28_31_July_2026-1.pdf)
-- [4-7 August](Nomhle_Njengele_Agile_Logbook_4_7_August_06.pdf)
+
+### 14–17 July
+
+<img src="logbook-14-17-july.jpg" alt="Agile Logbook 14-17 July" width="400">
+
+### 21–24 July
+
+<img src="logbook-21-24-july.jpg" alt="Agile Logbook 21-24 July" width="400">
+
+### 28–31 July
+
+<img src="logbook-28-31-july.jpg" alt="Agile Logbook 28-31 July" width="400">
+
+### 4–7 August
+
+<img src="logbook-4-7-august.jpg" alt="Agile Logbook 4-7 August" width="400">
 
 **Reflection:**
-- **Situation:** Between 14 July and 7 August, I worked on the GoClean app while trying to meet tight deadlines for my capstone project. Managing my time was my biggest challenge.
-- **Task:** I had to record my daily progress, goals, and problems in my Agile logbook.
-- **Action:** Every day, I wrote down what I finished such as presentation slides, Figma wireframes, Trello setup, coding the password recovery pages, and setting up sprint boards.
-- **Result:** Keeping a daily logbook helped me track my progress and see how I managed my time under pressure. It gave me great hands-on experience with Agile teamwork and time management.
+
+- **Situation:** Between 14 July and 7 August, I worked on different parts of the GoClean project while also trying to complete other project work and meet deadlines. There were many activities to manage, including creating slides, preparing Figma wireframes, organising Trello tasks, working on password reset pages, and preparing sprint boards. Managing my time was challenging because I had to balance several responsibilities.
+
+- **Task:** My responsibility was to keep my Agile logbook updated every day. I needed to record what I had completed, what I planned to do next, and any problems or challenges that affected my progress. This helped me keep track of my work and remember what happened during each stage of the project.
+
+- **Action:** I regularly updated my logbook with my daily activities, completed tasks, and future plans. I recorded the work I had done, such as preparing slides, creating Figma designs, setting up Trello, working on password reset pages, and organising sprint boards. I also wrote down challenges I experienced, especially when I had several deadlines close together. By recording this information, I could look back at my progress and understand which tasks needed more attention.
+
+- **Result:** Keeping the logbook helped me see how much work I was completing and where I needed to improve. It also gave me a record of my progress throughout the project. When I had busy days, I could use my previous notes to remind myself of unfinished tasks and plan what needed to be done next. It helped me become more aware of how I was using my time.
+
+- **What I Learned:** I learned that managing time is an important skill when working on a project with many deadlines. Writing down daily activities makes it easier to stay organised and notice problems before they become bigger. I also learned that it is important to be realistic when planning tasks because some activities take longer than expected. In future projects, I will continue using daily notes and planning my work earlier so that I can manage pressure better.
+
 
 ---
+
 
 ## 💻 Portfolio Development & Web Publishing
 
 **Reflection:**
-- **Situation:** After finishing all our project work and documents, my final step was to put everything together into a clean digital portfolio using Markdown and GitHub Pages.
-- **Task:** My task was to organize the portfolio, format all the sections nicely, and publish the website so my teachers could easily read our work and open our PDF files.
-- **Action:** I wrote the Markdown files, added my images and links, and used GitHub to save and publish the updates online.
-- **Result:** I successfully published my professional portfolio. I learned how to use Markdown for technical writing and how to use GitHub Pages to share my software projects with the world.
+
+- **Situation:** After completing our project activities and documentation, I needed to bring all my work together into one portfolio. I wanted to present the work I had completed during the project in a clear and organised way. The portfolio also needed to include evidence, such as screenshots and documents, so that someone viewing it could understand my contribution and the progress I had made.
+
+- **Task:** My responsibility was to create and organise my portfolio using Markdown and publish it online using GitHub Pages. I needed to make sure that the different sections were easy to follow, that the images appeared correctly, and that the reflections explained what I had done and learned during the project.
+
+- **Action:** I wrote the Markdown code to create the different portfolio sections and added headings, paragraphs, lists, and images to organise the information. I included evidence from the GoClean project, such as the live application, team charter, Trello boards, user stories, and Agile logbook. I used GitHub to save my changes and publish the portfolio through GitHub Pages. I also checked the published page to make sure the content was displayed properly and was easy to read.
+
+- **Result:** I successfully published my portfolio online in an organised format. It brought together my project evidence, activities, and reflections in one place. This made it easier for someone to view my work and understand the responsibilities I had during the project. It also gave me a way to show the skills and knowledge I gained throughout the development process.
+
+- **What I Learned:** I learned how Markdown can be used to create organised web pages and how GitHub Pages makes it possible to publish a portfolio online. I also realised that presenting work is just as important as completing it because clear documentation helps other people understand what has been achieved. This experience improved my confidence in using GitHub, writing Markdown, organising files, and presenting my software development work professionally.
+
+
+
