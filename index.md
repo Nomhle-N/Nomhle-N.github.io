@@ -210,7 +210,7 @@ My portfolio is now live online. This experience taught me an easy way to publis
 
 <details>
 
-<summary><b>Click here to view User Stories & Task Breakdown</b></summary>
+<summary><b>Expand below to view User Stories & Task Breakdown</b></summary>
 
 <br>
 
