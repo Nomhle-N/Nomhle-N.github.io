@@ -548,23 +548,23 @@ My portfolio is now live online. This experience taught me an easy way to publis
 
 ### Sprint 1 Board
 
-<img src="1000987851.jpg" alt="Sprint 1 Board" width="500">
+<img src="1000987851.jpg" alt="Sprint 1 Board" width="250">
 
 ### Sprint 2 Board
 
-<img src="1000987852.jpg" alt="Sprint 2 Board" width="500">
+<img src="1000987852.jpg" alt="Sprint 2 Board" width="250">
 
 ### Sprint 3 Board
 
-<img src="1000987853.jpg" alt="Sprint 3 Board" width="500">
+<img src="1000987853.jpg" alt="Sprint 3 Board" width="250">
 
 ### Sprint 4 Board
 
-<img src="1000987854.jpg" alt="Sprint 4 Board" width="500">
+<img src="1000987854.jpg" alt="Sprint 4 Board" width="250">
 
 ### Sprint 5 Board
 
-<img src="1000987855.jpg" alt="Sprint 5 Board" width="500">
+<img src="1000987855.jpg" alt="Sprint 5 Board" width="250">
 
 **Reflection:**
 
