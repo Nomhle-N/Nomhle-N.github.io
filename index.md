@@ -194,13 +194,13 @@ My portfolio is now live online. This experience taught me an easy way to publis
 <b>Evidence:</b>
 
 <p><i>Trello User Stories list: User Stories 1 to 4</i></p>
-<img src="user1.png" alt="Trello User Stories board: User Stories 1 to 4" style="max-width:100%; width:150px; border:1px solid #d0d7de; border-radius:8px;">
+<img src="user1.png" alt="Trello User Stories board: User Stories 1 to 4" style="max-width:100%; width:500px; border:1px solid #d0d7de; border-radius:8px;">
 
 <p><i>Trello User Stories list: User Stories 5 to 8</i></p>
-<img src="user2.jpg" alt="Trello User Stories board: User Stories 5 to 8" style="max-width:100%; width:150px; border:1px solid #d0d7de; border-radius:8px;">
+<img src="user2.jpg" alt="Trello User Stories board: User Stories 5 to 8" style="max-width:100%; width:500px; border:1px solid #d0d7de; border-radius:8px;">
 
 <p><i>Trello User Stories list: User Stories 9 to 12</i></p>
-<img src="user3.jpg" alt="Trello User Stories board: User Stories 9 to 12" style="max-width:100%; width:150px; border:1px solid #d0d7de; border-radius:8px;">
+<img src="user3.jpg" alt="Trello User Stories board: User Stories 9 to 12" style="max-width:100%; width:500px; border:1px solid #d0d7de; border-radius:8px;">
 
 <br>
 
@@ -548,23 +548,23 @@ My portfolio is now live online. This experience taught me an easy way to publis
 
 ### Sprint 1 Board
 
-<img src="1000987851.jpg" alt="Sprint 1 Board" width="150">
+<img src="1000987851.jpg" alt="Sprint 1 Board" width="500">
 
 ### Sprint 2 Board
 
-<img src="1000987852.jpg" alt="Sprint 2 Board" width="150">
+<img src="1000987852.jpg" alt="Sprint 2 Board" width="500">
 
 ### Sprint 3 Board
 
-<img src="1000987853.jpg" alt="Sprint 3 Board" width="150">
+<img src="1000987853.jpg" alt="Sprint 3 Board" width="500">
 
 ### Sprint 4 Board
 
-<img src="1000987854.jpg" alt="Sprint 4 Board" width="150">
+<img src="1000987854.jpg" alt="Sprint 4 Board" width="500">
 
 ### Sprint 5 Board
 
-<img src="1000987855.jpg" alt="Sprint 5 Board" width="150">
+<img src="1000987855.jpg" alt="Sprint 5 Board" width="500">
 
 **Reflection:**
 
@@ -588,19 +588,19 @@ My portfolio is now live online. This experience taught me an easy way to publis
 
 ### 14–17 July
 
-<img src="logbook-14-17-july.jpg" alt="Agile Logbook 14-17 July" width="400">
+<img src="logbook-14-17-july.jpg" alt="Agile Logbook 14-17 July" width="500">
 
 ### 21–24 July
 
-<img src="logbook-21-24-july.jpg" alt="Agile Logbook 21-24 July" width="400">
+<img src="logbook-21-24-july.jpg" alt="Agile Logbook 21-24 July" width="500">
 
 ### 28–31 July
 
-<img src="logbook-28-31-july.jpg" alt="Agile Logbook 28-31 July" width="400">
+<img src="logbook-28-31-july.jpg" alt="Agile Logbook 28-31 July" width="500">
 
 ### 4–7 August
 
-<img src="logbook-4-7-august.jpg" alt="Agile Logbook 4-7 August" width="400">
+<img src="logbook-4-7-august.jpg" alt="Agile Logbook 4-7 August" width="500">
 
 **Reflection:**
 
