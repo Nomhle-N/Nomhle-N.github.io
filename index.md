@@ -175,6 +175,7 @@ My portfolio is now live online. This experience taught me an easy way to publis
 <img src="charter-page-3.jpg" alt="GoClean Agile Team Charter - Page 3" width="600">
 <img src="charter-page-4.jpg" alt="GoClean Agile Team Charter - Page 4" width="600">
 <img src="charter-page-5.jpg" alt="GoClean Agile Team Charter - Page 5" width="600">
+
 **Reflection:**
 
 - **Situation:** Our group of five started working on GoClean after our lecturer suggested changing our original idea from a clinic booking system to a laundry pickup and delivery service. This meant that we had to adjust our plans and think about a completely different type of application. Since we were working as a team, we needed to understand how we would communicate, share responsibilities, and work towards the same goal.
