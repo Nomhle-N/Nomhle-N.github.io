@@ -579,7 +579,7 @@ My portfolio is now live online. This experience taught me an easy way to publis
 
 ### 21–24 July
 
-<img src="logbook-21-24-july-2.jpg" alt="Agile Logbook 21-24 July" width="400">
+<img src="logbook-21-24-july.jpg" alt="Agile Logbook 21-24 July" width="400">
 
 ### 28–31 July
 
