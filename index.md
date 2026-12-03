@@ -175,7 +175,6 @@ My portfolio is now live online. This experience taught me an easy way to publis
 <img src="charter-page-3.jpg" alt="GoClean Agile Team Charter - Page 3" width="600">
 <img src="charter-page-4.jpg" alt="GoClean Agile Team Charter - Page 4" width="600">
 <img src="charter-page-5.jpg" alt="GoClean Agile Team Charter - Page 5" width="600">
-
 **Reflection:**
 
 - **Situation:** Our group of five started working on GoClean after our lecturer suggested changing our original idea from a clinic booking system to a laundry pickup and delivery service. This meant that we had to adjust our plans and think about a completely different type of application. Since we were working as a team, we needed to understand how we would communicate, share responsibilities, and work towards the same goal.
@@ -552,11 +551,11 @@ My portfolio is now live online. This experience taught me an easy way to publis
 
 <table>
 <tr>
-<td align="center"><img src="1000987851.jpg" alt="Sprint 1 Board" width="150"><br><b>Sprint 1 Board</b></td>
-<td align="center"><img src="1000987852.jpg" alt="Sprint 2 Board" width="150"><br><b>Sprint 2 Board</b></td>
-<td align="center"><img src="1000987853.jpg" alt="Sprint 3 Board" width="150"><br><b>Sprint 3 Board</b></td>
-<td align="center"><img src="1000987854.jpg" alt="Sprint 4 Board" width="150"><br><b>Sprint 4 Board</b></td>
-<td align="center"><img src="1000987855.jpg" alt="Sprint 5 Board" width="150"><br><b>Sprint 5 Board</b></td>
+<td align="center"><img src="1000987851.jpg" alt="Sprint 1 Board" width="200"><br><b>Sprint 1 Board</b></td>
+<td align="center"><img src="1000987852.jpg" alt="Sprint 2 Board" width="200"><br><b>Sprint 2 Board</b></td>
+<td align="center"><img src="1000987853.jpg" alt="Sprint 3 Board" width="200"><br><b>Sprint 3 Board</b></td>
+<td align="center"><img src="1000987854.jpg" alt="Sprint 4 Board" width="200"><br><b>Sprint 4 Board</b></td>
+<td align="center"><img src="1000987855.jpg" alt="Sprint 5 Board" width="200"><br><b>Sprint 5 Board</b></td>
 </tr>
 </table>
 
